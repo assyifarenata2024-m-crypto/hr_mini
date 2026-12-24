@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "105344709105",
+    "project_id": "hr-mini-8d50b",
+    "storage_bucket": "hr-mini-8d50b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:105344709105:android:11e8bbd04f90e6e83e5450",
+        "android_client_info": {
+          "package_name": "id.ac.banisaleh.nim24011130336.hrmini"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHW58dj8Q8_hF8DUhzf2HwkoaEM1PRAdU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
